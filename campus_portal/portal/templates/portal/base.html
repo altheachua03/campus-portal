@@ -1,0 +1,43 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{% block title %}Campus Portal{% endblock %}</title>
+
+    <link rel="stylesheet" href="{% static 'portal/css/style.css' %}">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-content">
+
+            <div class="logo-container">
+                <img src="{% static 'portal/images/logo.jpg' %}"
+                     alt="Campus Portal Logo"
+                     class="site-logo">
+
+                <h1>Campus Portal</h1>
+            </div>
+
+        </div>
+    </header>
+
+    {% include 'portal/partials/navbar.html' %}
+
+    <main class="container">
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Campus Portal. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,161 @@
+
+/* General page styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #203040;
+    background-color: #f5f8fb;
+}
+
+/* Reusable content container */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Header */
+.site-header {
+    background-color: #214d68;
+    color: white;
+    padding: 20px 0;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.site-logo {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.site-header h1 {
+    margin: 0;
+    font-size: 28px;
+    color: white;
+}
+
+/* Navigation bar */
+.site-nav {
+    background-color: #17394f;
+}
+
+.site-nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    margin: 0;
+    padding: 12px 0;
+}
+
+.site-nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.site-nav a:hover {
+    text-decoration: underline;
+}
+
+/* Keyboard accessibility */
+a:focus-visible {
+    outline: 3px solid #ffdb70;
+    outline-offset: 4px;
+}
+
+/* Main content */
+main.container {
+    min-height: 65vh;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+section {
+    background-color: white;
+    padding: 24px;
+    margin-bottom: 22px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+h2 {
+    color: #214d68;
+    margin-top: 0;
+}
+
+h3 {
+    color: #285d7b;
+    margin-bottom: 8px;
+}
+
+/* Home page features */
+.feature-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 0;
+}
+
+.feature-list li {
+    background-color: #eef5f8;
+    padding: 18px;
+    border-radius: 6px;
+}
+
+.feature-list h3 {
+    margin-top: 0;
+}
+
+/* Footer */
+.site-footer {
+    background-color: #214d68;
+    color: white;
+    padding: 16px 0;
+    text-align: center;
+}
+
+.site-footer p {
+    margin: 0;
+}
+
+/* Responsive layout for smaller screens */
+@media (max-width: 600px) {
+    .site-header h1 {
+        font-size: 23px;
+    }
+
+    .site-logo {
+        width: 45px;
+        height: 45px;
+    }
+
+    .site-nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .feature-list {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 18px;
+    }
+}
