@@ -64,13 +64,13 @@ campus_portal/
 
 ## Screenshots
 
-### Login Screen
+### Home Page
 
-<img src="screenshots/home.png" alt="Campus Portal Home" width="250"/>
+<img src="campus_portal/screenshots/home.png" alt="Campus Portal Home Page" width="500"/>
 
-### Welcome Screen
+### About Page
 
-<img src="screenshots/about.png" alt="Campus Portal About" width="250"/>
+<img src="campus_portal/screenshots/about.png" alt="Campus Portal About Page" width="500"/>
 
 ## Installation and Setup
 
